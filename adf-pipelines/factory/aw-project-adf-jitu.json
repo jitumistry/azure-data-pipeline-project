@@ -1,0 +1,15 @@
+{
+	"name": "aw-project-adf-jitu",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Enabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3f33ec96-5dd9-44f3-be12-f0b6237bc2cb",
+		"tenantId": "04abd10b-5693-44ca-867a-36fa4a5dde7d"
+	}
+}
