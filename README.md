@@ -12,7 +12,7 @@ An end-to-end cloud data pipeline built on Microsoft Azure that ingests **10 dat
 
 ## 📐 Architecture
 
-![Architecture Diagram](architecture/architecture-diagram.png)
+![Architecture Diagram](https://raw.githubusercontent.com/jitumistry/azure-data-pipeline-project/refs/heads/main/Pipeline%20Architecture/azure_pipeline_architecture_real.svg?token=GHSAT0AAAAAAD366WGTQGUO5DUHLR526V6Y2QFRUQA)
 
 ---
 
